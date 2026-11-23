@@ -84,7 +84,7 @@ There is no `pixi.toml` on this branch — if you add one for local development 
 convenience and does not replace `requirements.txt`. A local `.venv` already exists:
 
 ```bash
-.venv/bin/python --version                       # 3.12
+.venv/bin/python --version                       # 3.14
 .venv/bin/python -c "import keras, jax; print(keras.__version__, keras.backend.backend(), jax.default_backend())"
 .venv/bin/python -m pip install -r requirements.txt
 ```
